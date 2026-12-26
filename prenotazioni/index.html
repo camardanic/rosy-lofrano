@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="robots" content="noindex,nofollow">
+<title>Prenotazioni | prototipo</title>
+<link rel="icon" href="../img/icona-rl.svg">
+<link rel="stylesheet" href="pannello.css">
+</head>
+<body>
+<a class="salta" href="#vista">Vai al contenuto</a>
+<p class="demo"><b>Prototipo.</b> Persone inventate. Non scrivere dati veri: ricaricando la pagina si cancella tutto.</p>
+<header>
+  <img src="../img/rosy-lofrano-nero.svg" alt="Rosy Lofrano" width="150" height="44">
+  <nav aria-label="Sezioni">
+    <button type="button" data-vai="oggi">Oggi</button>
+    <button type="button" data-vai="richieste">Richieste<span class="n" id="n-richieste"></span></button>
+    <button type="button" data-vai="agenda">Agenda</button>
+    <button type="button" data-vai="pazienti">Pazienti</button>
+  </nav>
+</header>
+<main id="vista" tabindex="-1"><noscript><p>Per usare le prenotazioni serve JavaScript.</p></noscript></main>
+<dialog id="finestra" aria-labelledby="titolo-finestra"></dialog>
+<div id="avviso" role="status"></div>
+<script src="pannello.js"></script>
+</body>
+</html>
