@@ -1,0 +1,24 @@
+{
+ "tipo": "prova",
+ "versione": "a1cdbe8dd402",
+ "file": {
+  "index.html": "643aacea41998446c53274868b9e04e8c9a921dee705f218d4841e6b7c39f694",
+  "ansia.html": "aa914b1636d7aaf6a58966defd9bd2bac4cc00054796032bd44fcfea92a5726a",
+  "relazioni-e-coppia.html": "8ea483d27ab96fe557d7f48d1f1e1dd1417a37f6cce73c3cf728fc8a94b63b87",
+  "autostima.html": "d6e7c2302aa51efa8f21b5dc8cf444a73f831de2ae16d7e9f488d5fbb126aab7",
+  "lutto.html": "0b282b3ec33dcc6aa43d0f4c9eb7266423b91f9677e5c3ae027685bd8dd6a958",
+  "adolescenza.html": "0c102a1a10c9dd6e9b107963a64a51ce9c38762fe2669b47ce76a98165a9fd1c",
+  "cambiamenti.html": "d5d4a6554b749333ebd5668cc5c453c0530ec6d1fed25bdc8ef7249b33748015",
+  "privacy.html": "66ca9f914d08743c6bf32baf050be272acce31113d6764b75b86757ba109e5d7",
+  "note-legali.html": "dec5eafd7cacf29a2577768376446d083fd718ec52dd4814316305e2d3f9f567",
+  "stile.css": "f05682f432be99d16a88012123590a8ca2ae0606ebe1731dd727e5972efebaf8",
+  "sito.js": "bdf7bc92f53d960bcc7da1aceb65c83762ee06c0666dc93925dd03f7c2be4a67",
+  "img/anteprima.jpg": "188ab5dfd2da1bcad9f046dcc83914a0c439a6cb4ffc14a148baa13519935d5a",
+  "img/icona-rl.svg": "c47338fbc9034d5770abb79999bd46520036f4fe59c0c21cd25f892d41b1d190",
+  "img/rosy-lofrano-bianco.svg": "fb4eeca9272e3900c72ce4a016da37066c11bd5ce6f52df87c7b88713207b3fc",
+  "img/rosy-lofrano-nero.svg": "02557dcdd3eb776d38078612a0f2c6286bbb1a8717aa937291e584d6ce45f97a",
+  "img/rosy-lofrano.jpg": "1b6c0af132d879d870c794d37b50eaa231ac2671625d0a18eefd6db8cb31aec7",
+  "font/dm-sans.woff2": "ca72d2bcea8f4daa783dbdfa2d9b46068c3ce38168e05918fb867aa453b4f890",
+  "font/dm-serif-display.woff2": "fdf61e20fd2c0108e0ea28da4daca0035205b4b7fc031a3974b865b704de160a"
+ }
+}
