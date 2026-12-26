@@ -1,6 +1,6 @@
 {
  "tipo": "prova",
- "versione": "a1cdbe8dd402",
+ "versione": "1603246ccd11",
  "file": {
   "index.html": "643aacea41998446c53274868b9e04e8c9a921dee705f218d4841e6b7c39f694",
   "ansia.html": "aa914b1636d7aaf6a58966defd9bd2bac4cc00054796032bd44fcfea92a5726a",
@@ -19,6 +19,9 @@
   "img/rosy-lofrano-nero.svg": "02557dcdd3eb776d38078612a0f2c6286bbb1a8717aa937291e584d6ce45f97a",
   "img/rosy-lofrano.jpg": "1b6c0af132d879d870c794d37b50eaa231ac2671625d0a18eefd6db8cb31aec7",
   "font/dm-sans.woff2": "ca72d2bcea8f4daa783dbdfa2d9b46068c3ce38168e05918fb867aa453b4f890",
-  "font/dm-serif-display.woff2": "fdf61e20fd2c0108e0ea28da4daca0035205b4b7fc031a3974b865b704de160a"
+  "font/dm-serif-display.woff2": "fdf61e20fd2c0108e0ea28da4daca0035205b4b7fc031a3974b865b704de160a",
+  "prenotazioni/index.html": "7baa30a1c2d94c8c1f92deba604ac0b00ba2bf3e14f64b774ca02737d8b06985",
+  "prenotazioni/pannello.css": "65ec1c4e1a0e64884a9981e938baaa202a907e5d51ed95df30e41da5f05f5346",
+  "prenotazioni/pannello.js": "0da903a1e02b7ea319af8eafae9439763ebb11bfcf0b9462852ec0735c175e49"
  }
 }
