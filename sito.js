@@ -5,6 +5,15 @@ menu.addEventListener('click',e=>e.target.closest('a')&&chiudi());
 document.addEventListener('click',e=>menu.contains(e.target)||chiudi());
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){chiudi();menu.firstElementChild.focus()}});
 
+// barra sempre in alto: prende lo sfondo bianco appena si scorre
+const radice=document.documentElement,giu=()=>radice.classList.toggle('giu',scrollY>40);
+radice.classList.add('barra');addEventListener('scroll',giu,{passive:true});giu();
+
+// segnali nelle pagine dei temi: su telefono è aperto solo il primo, su schermo largo sono tutti visibili
+const segnali=[...document.querySelectorAll('.segni details')],largo=matchMedia('(min-width:801px)');
+const sistema=()=>segnali.forEach((d,i)=>{d.open=largo.matches||i===0;d.firstElementChild.tabIndex=largo.matches?-1:0});
+largo.addEventListener('change',sistema);sistema();
+
 document.querySelectorAll('.mostra').forEach(b=>b.addEventListener('click',()=>{
   const e=[...atob(b.dataset.m)].reverse().join(''),a=document.createElement('a');
   a.href='mailto:'+e;a.textContent=e;b.replaceWith(a);a.focus();
